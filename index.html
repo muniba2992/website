@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    section {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* Profile Section */
+    .profile {
+      background: linear-gradient(to right, #74ebd5, #ACB6E5);
+      color: #fff;
+    }
+
+    .profile img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 5px solid white;
+      margin-bottom: 20px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .profile img:hover {
+      transform: scale(1.1);
+    }
+
+    .btn {
+      margin-top: 30px;
+      padding: 12px 25px;
+      background: #fff;
+      color: #333;
+      font-size: 1rem;
+      border-radius: 30px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: #333;
+      color: #fff;
+    }
+
+    /* Education Section */
+    .education {
+      background: linear-gradient(to right, #FFDEE9, #B5FFFC);
+    }
+
+    .education h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #444;
+    }
+
+    .education li {
+      margin: 12px 0;
+      padding: 10px;
+      background: rgba(255,255,255,0.8);
+      border-radius: 12px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* Degrees Section */
+    .degrees {
+      background: linear-gradient(to right, #d4fc79, #96e6a1);
+    }
+
+    .degrees h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    .degrees li {
+      margin: 12px 0;
+      padding: 10px;
+      background: rgba(255,255,255,0.9);
+      border-radius: 12px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* Contact Section */
+    .contact {
+      background: linear-gradient(to right, #ffecd2, #fcb69f);
+      color: #333;
+    }.contact h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .contact p {
+      margin: 10px 0;
+    }
+
+    .social-links a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 20px;
+      border-radius: 30px;
+      background: #333;
+      color: #fff;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .social-links a:hover {
+      background: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Profile Page -->
+  <section class="profile" id="profile">
+    <img src="profile.jpg" alt="My Picture">
+    <h1>Muniba bilal</h1>
+    <p>About Me: A short introduction about myself.</p>
+    <a href="#education" class="btn">Next Page ⬇</a>
+  </section>
+
+  <!-- Education Page -->
+  <section class="education" id="education">
+    <h2>📚 Education</h2>
+    <ul>
+      <li>Secondary Education: Daanish school  girls hasilpur, Year2024</li>
+      <li>Graduation (Ongoing): Pakistan institute of engineering and applied science</li>
+    </ul>
+    <a href="#degrees" class="btn">Next: Degrees ⬇</a>
+  </section>
+
+  <!-- Degrees Page -->
+  <section class="degrees" id="degrees">
+    <h2>🎓 Degrees</h2>
+    <ul>
+      <li>Bachelor of Science in metallurgy and material engineering (Ongoing)</li>
+      <li>Intermediate in ICS(Year_2024)</li>
+      <li>Matriculation in Computer Science (Year_2022)</li>
+    </ul>
+    <a href="#contact" class="btn">Next: Contact Me ⬇</a>
+  </section>
+
+  <!-- Contact Page -->
+  <section class="contact" id="contact">
+    <h2>📞 Contact Me</h2>
+    <p>Email: <a href="mailto: muneebabilal38@email.com">muneebabilal38@email.com</a></p>
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+      <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+    </div>
+  </section>
+
+</body>
+</html>
